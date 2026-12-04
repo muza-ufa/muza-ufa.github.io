@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 280">
+  <defs>
+    <linearGradient id="upper" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".7" stop-color="#ece6df"/><stop offset="1" stop-color="#cfc6bc"/>
+    </linearGradient>
+    <linearGradient id="sole" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fbf8f4"/><stop offset=".6" stop-color="#e2dad1"/><stop offset="1" stop-color="#b9afa4"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff6a4c"/><stop offset="1" stop-color="#b8321f"/>
+    </linearGradient>
+    <linearGradient id="collar" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2b2220"/><stop offset="1" stop-color="#0f0b0a"/>
+    </linearGradient>
+  </defs>
+  <!-- sole -->
+  <path d="M22 210 Q18 238 46 244 L382 246 Q420 244 424 214 L420 196 L26 196 Z" fill="url(#sole)"/>
+  <path d="M30 230 L414 230" stroke="#a89d92" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- upper -->
+  <path d="M30 200 L40 64 Q44 30 80 28 L150 26 Q170 26 176 46 L190 98 Q236 112 300 128 Q380 146 412 172 Q426 186 420 200 Z" fill="url(#upper)"/>
+  <!-- collar -->
+  <path d="M40 64 Q44 30 80 28 L150 26 Q170 26 176 46 L168 52 Q150 42 92 46 Q60 50 52 80 Z" fill="url(#collar)"/>
+  <!-- toe cap -->
+  <path d="M300 128 Q380 146 412 172 Q426 186 420 200 L330 200 Q318 158 300 128 Z" fill="#f3eee8" stroke="#d6cdc3" stroke-width="2"/>
+  <!-- side stripe accent -->
+  <path d="M70 170 Q150 120 252 132 Q210 150 190 172 Q140 168 70 170 Z" fill="url(#accent)"/>
+  <!-- ankle patch -->
+  <circle cx="74" cy="104" r="14" fill="#efe9e2" stroke="#cfc6bc" stroke-width="2"/>
+  <circle cx="74" cy="104" r="6" fill="#e8442e"/>
+  <!-- laces -->
+  <g stroke="#2b2220" stroke-width="7" stroke-linecap="round">
+    <path d="M168 60 L196 54"/><path d="M178 82 L208 78"/><path d="M196 104 L228 104"/><path d="M222 118 L252 122"/>
+  </g>
+  <g fill="#6b5f56"><circle cx="164" cy="62" r="3.5"/><circle cx="174" cy="84" r="3.5"/><circle cx="192" cy="106" r="3.5"/><circle cx="218" cy="120" r="3.5"/></g>
+  <!-- tongue -->
+  <path d="M150 26 Q176 6 196 20 L200 50 L176 46 Z" fill="#ffffff" stroke="#d6cdc3" stroke-width="2"/>
+  <!-- seams -->
+  <path d="M40 150 Q130 140 300 150" fill="none" stroke="#d6cdc3" stroke-width="2" stroke-dasharray="4 5"/>
+</svg>

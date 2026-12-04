@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 280">
+  <defs>
+    <linearGradient id="wood" x1="0" x2="1">
+      <stop offset="0" stop-color="#5a2a14"/><stop offset=".35" stop-color="#a5602f"/><stop offset=".55" stop-color="#7a3d1c"/><stop offset="1" stop-color="#3e1b0c"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6efe6"/><stop offset="1" stop-color="#dccfc0"/>
+    </linearGradient>
+    <linearGradient id="brass" x1="0" x2="1">
+      <stop offset="0" stop-color="#7a5a22"/><stop offset=".5" stop-color="#f1d083"/><stop offset="1" stop-color="#8a6526"/>
+    </linearGradient>
+  </defs>
+  <path d="M86 14 L134 14 L194 252 Q196 266 182 266 L38 266 Q24 266 26 252 Z" fill="url(#wood)"/>
+  <path d="M94 36 L126 36 L166 222 L54 222 Z" fill="url(#face)"/>
+  <g stroke="#8a7a6a" stroke-width="2"><path d="M70 200 L150 200"/><path d="M76 176 L144 176"/><path d="M82 152 L138 152"/><path d="M88 128 L132 128"/><path d="M94 104 L126 104"/></g>
+  <rect x="30" y="236" width="160" height="18" rx="4" fill="#2b140a" opacity=".55"/>
+  <!-- pendulum -->
+  <g transform="rotate(14 110 226)">
+    <rect x="106" y="40" width="8" height="190" rx="4" fill="url(#brass)"/>
+    <path d="M96 96 L124 96 L128 122 L92 122 Z" fill="url(#brass)"/>
+    <circle cx="110" cy="226" r="8" fill="#3e1b0c"/>
+  </g>
+  <rect x="92" y="10" width="36" height="10" rx="5" fill="#e8442e"/>
+</svg>
