@@ -9,7 +9,7 @@
   /* ---------- HERO ---------- */
   (function hero() {
     var sec = $('#top'), title = $('#heroTitle'), slogan = $('#heroSlogan'), line = $('#heroProgress'), cap = $('#capsuleText');
-    var objs = Array.prototype.map.call(document.querySelectorAll('.obj'), function (el) {
+    var objs = Array.prototype.map.call(document.querySelectorAll('.stage .obj'), function (el) {
       return { m: el.querySelector('.mover'), x: +el.dataset.x, y: +el.dataset.y, r: +el.dataset.r, o: +el.dataset.o };
     });
     var raf = 0;
@@ -50,7 +50,7 @@
   var SRC_VIDEO = 'Описание — из видео студии в 2ГИС';
   var CATS = [
     { id: 'choreo', name: 'Хореография', title: 'Хореография · choreo', items: [
-      { short: 'choreo с Элиной', name: 'Хореография с Элиной', img: 'img/choreo-elina.jpg', photo: true,
+      { short: 'choreo с Элиной', name: 'Хореография с Элиной', img: 'img/choreo-elina-2.jpg', photo: true,
         desc: 'У Элины много работы с музыкальностью, качеством движения, амплитудой, текстурами и разными техниками. Каждая хореография — новое настроение, новая музыка и новый способ двигаться.', src: SRC_VIDEO },
       { short: 'choreo с Каролиной', name: 'Хореография с Каролиной', img: 'img/choreo-karolina.jpg', photo: true,
         desc: 'Хореографии в экспериментальном направлении. Ученики в отзывах пишут об интересных и техничных связках, которые Каролина доступно объясняет.', src: 'Описание — из видео студии и отзыва в 2ГИС' }
@@ -193,6 +193,30 @@
   });
 
   setCat(0, false);
+
+  /* ---------- ОТЗЫВЫ: лента листов ---------- */
+  (function lane() {
+    var el = $('#lane'), prevB = $('#lPrev'), nextB = $('#lNext'), cnt = $('#lCount');
+    if (!el) return;
+    var sheets = Array.prototype.slice.call(el.children), n = sheets.length, raf = 0;
+    function step() { return sheets.length > 1 ? sheets[1].offsetLeft - sheets[0].offsetLeft : el.clientWidth; }
+    function idx() { return clamp(Math.round(el.scrollLeft / step()), 0, n - 1); }
+    function upd() {
+      raf = 0;
+      var i = idx(), max = el.scrollWidth - el.clientWidth - 2;
+      cnt.textContent = pad(i + 1) + ' / ' + pad(n);
+      prevB.disabled = el.scrollLeft <= 2; nextB.disabled = el.scrollLeft >= max;
+    }
+    function go(d) { el.scrollBy({ left: d * step(), behavior: reduce.matches ? 'auto' : 'smooth' }); }
+    prevB.addEventListener('click', function () { go(-1); });
+    nextB.addEventListener('click', function () { go(1); });
+    el.addEventListener('scroll', function () { if (!raf) raf = requestAnimationFrame(upd); }, { passive: true });
+    el.addEventListener('keydown', function (e) {
+      if (e.key === 'ArrowRight') { go(1); e.preventDefault(); } else if (e.key === 'ArrowLeft') { go(-1); e.preventDefault(); }
+    });
+    window.addEventListener('resize', upd);
+    upd();
+  })();
 
   /* ---------- FAQ: один открыт, первый открыт по умолчанию ---------- */
   var qs = Array.prototype.slice.call(document.querySelectorAll('#faqList .q button'));

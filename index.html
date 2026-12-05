@@ -9,13 +9,15 @@
 <meta name="theme-color" content="#0d0a0a">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/manrope-800.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <symbol id="i-aur" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
   <symbol id="i-adr" viewBox="0 0 24 24"><path d="m7 7 10 10"/><path d="M17 7v10H7"/></symbol>
   <symbol id="i-ad" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+  <symbol id="i-al" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+  <symbol id="i-ar" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
   <symbol id="i-au" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
   <symbol id="i-cu" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
   <symbol id="i-cd" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
@@ -70,12 +72,12 @@
         </g>
       </svg>
 
-      <!-- Левитирующие предметы (рисованные SVG). Порядок важен для формул разлёта. -->
-      <div class="obj o-ribbon" data-x="-1" data-y="-.35" data-r="28" data-o=".85" aria-hidden="true"><div class="mover"><img class="float-a" style="animation-delay:-2s" src="img/fx/ribbon.svg" alt="" fetchpriority="high"></div></div>
-      <div class="obj o-spot" data-x="1" data-y="-.25" data-r="-14" data-o=".9" aria-hidden="true"><div class="mover"><img class="float-b" src="img/fx/spotlight.svg" alt="" fetchpriority="high"></div></div>
-      <div class="obj o-sneaker near" data-x="-.8" data-y=".9" data-r="-14" data-o="1" aria-hidden="true"><div class="mover"><img class="float-a" style="animation-direction:reverse" src="img/fx/sneaker.svg" alt="" fetchpriority="high"></div></div>
-      <div class="obj o-metronome" data-x="-.6" data-y="-.8" data-r="-18" data-o=".9" aria-hidden="true"><div class="mover"><img class="float-b" style="animation-delay:-3s" src="img/fx/metronome.svg" alt="" fetchpriority="high"></div></div>
-      <div class="obj o-phones" data-x=".9" data-y=".85" data-r="16" data-o="1" aria-hidden="true"><div class="mover"><img class="float-a" style="animation-delay:-4s" src="img/fx/headphones.svg" alt="" fetchpriority="high"></div></div>
+      <!-- Левитирующие предметы (фото, см. img/hero/LICENSES.md). Порядок важен для формул разлёта. -->
+      <div class="obj o-pointe" data-x="-1" data-y="-.35" data-r="16" data-o=".92" aria-hidden="true"><div class="mover"><img class="float-a" style="animation-delay:-2s" src="img/hero/pointe.png" alt="" fetchpriority="high" width="900" height="784"></div></div>
+      <div class="obj o-spot" data-x="1" data-y="-.25" data-r="-8" data-o=".95" aria-hidden="true"><div class="mover"><img class="float-b" src="img/hero/spotlight.png" alt="" fetchpriority="high" width="538" height="900"></div></div>
+      <div class="obj o-sneaker near" data-x="-.8" data-y=".9" data-r="-10" data-o="1" aria-hidden="true"><div class="mover"><img class="float-a" style="animation-direction:reverse" src="img/hero/sneaker.png" alt="" fetchpriority="high" width="900" height="724"></div></div>
+      <div class="obj o-metronome" data-x="-.6" data-y="-.8" data-r="-12" data-o=".95" aria-hidden="true"><div class="mover"><img class="float-b" style="animation-delay:-3s" src="img/hero/metronome.png" alt="" fetchpriority="high" width="547" height="900"></div></div>
+      <div class="obj o-phones" data-x=".9" data-y=".85" data-r="14" data-o="1" aria-hidden="true"><div class="mover"><img class="float-a" style="animation-delay:-4s" src="img/hero/headphones.png" alt="" fetchpriority="high" width="900" height="756"></div></div>
 
       <div class="title-wrap" id="heroTitle"><h1>МУЗА</h1></div>
 
@@ -120,7 +122,7 @@
       <div id="cardHost"></div>
     </div>
     <div class="cat-foot">
-      <span>Сначала — пробное занятие</span>
+      <span>Пробное занятие — 400–900 ₽ (прайс 2ГИС, 28.08.2026)</span>
       <span class="m">Цены — диапазоны из карточки 2ГИС (обновлено 28 августа 2026), не публичная оферта. Стоимость по направлениям уточняйте по телефону.</span>
     </div>
   </section>
@@ -154,59 +156,91 @@
   <section class="sec reviews" id="reviews" aria-labelledby="rvTitle">
     <div class="sec-top"><span class="mark">Отзывы</span><span>04 / Муза</span></div>
     <div class="head-split">
-      <h2 class="h2" id="rvTitle">Говорят<span class="g">ученики и родители</span></h2>
-      <p class="side"><b>5,0 в 2ГИС</b> — 35 оценок, 31 отзыв.<br>Цитаты сокращены, полные тексты — в карточке.</p>
+      <h2 class="h2" id="rvTitle">Говорят —<span class="g">ученики и родители</span></h2>
+      <p class="side">5,0 в 2ГИС — 35 оценок, 31 отзыв.<br>Цитаты сокращены, полные тексты — в карточке.</p>
     </div>
-    <div class="rv-grid">
-      <article class="rv"><div class="k"><span>Муза / 01</span><span class="stars" aria-label="5 из 5">★★★★★</span></div>
-        <blockquote>«В залах — хорошая подсветка, большие зеркала, удобные раздевалки, кулер с водой, все чисто и красиво»</blockquote>
-        <div class="who"><div>Арина С.<span>29 августа 2026</span></div><a href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ico" style="width:14px;height:14px"><use href="#i-aur"/></svg></a></div></article>
-      <article class="rv"><div class="k"><span>Муза / 02</span><span class="stars" aria-label="5 из 5">★★★★★</span></div>
-        <blockquote>«Связки сложные, продуманные, всегда заставляют расти и улучшать свои навыки»</blockquote>
-        <div class="who"><div>Мария И.<span>28 августа 2026</span></div><a href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ico" style="width:14px;height:14px"><use href="#i-aur"/></svg></a></div></article>
-      <article class="rv"><div class="k"><span>Муза / 03</span><span class="stars" aria-label="5 из 5">★★★★★</span></div>
-        <blockquote>«Занятия включают не только танцы, но и физ подготовку, растяжку»</blockquote>
-        <div class="who"><div>Гузель Х.<span>29 августа 2026</span></div><a href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ico" style="width:14px;height:14px"><use href="#i-aur"/></svg></a></div></article>
-      <article class="rv"><div class="k"><span>Муза / 04</span><span class="stars" aria-label="5 из 5">★★★★★</span></div>
-        <blockquote>«Элина подробно объясняет движения, уделяя внимание деталям и ощущениям»</blockquote>
-        <div class="who"><div>Софья К.<span>27 августа 2026</span></div><a href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ico" style="width:14px;height:14px"><use href="#i-aur"/></svg></a></div></article>
-      <article class="rv"><div class="k"><span>Муза / 05</span><span class="stars" aria-label="5 из 5">★★★★★</span></div>
-        <blockquote>«В коридоре есть зеркало, где перед занятием можно потренироваться… опытные тренера, которые обучат вас танцевать с нуля»</blockquote>
-        <div class="who"><div>Эвелина В.<span>27 августа 2026</span></div><a href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ico" style="width:14px;height:14px"><use href="#i-aur"/></svg></a></div></article>
-      <article class="rv"><div class="k"><span>Муза / 06</span><span class="stars" aria-label="5 из 5">★★★★★</span></div>
-        <blockquote>«Анжелика ведет 2 открытые группы разного возраста и 2 закрытые команды»</blockquote>
-        <div class="who"><div>Ирина Г.<span>31 августа 2026</span></div><a href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">2ГИС <svg class="ico" style="width:14px;height:14px"><use href="#i-aur"/></svg></a></div></article>
+    <div class="lane" id="lane" tabindex="0" role="region" aria-label="Отзывы: лента, листается вбок">
+      <figure class="sheet">
+        <div class="paper"><div class="p-top"><span>Муза / 01</span><span>5 из 5</span></div>
+          <blockquote>«В залах — хорошая подсветка, большие зеркала, удобные раздевалки, кулер с водой, все чисто и красиво»</blockquote>
+          <div class="p-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+          <a class="p-src" href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">Отзыв в 2ГИС <svg class="ico"><use href="#i-aur"/></svg></a></div>
+        <figcaption><b>Арина С.</b><span>29 августа 2026</span></figcaption>
+      </figure>
+      <figure class="sheet">
+        <div class="paper"><div class="p-top"><span>Муза / 02</span><span>5 из 5</span></div>
+          <blockquote>«Связки сложные, продуманные, всегда заставляют расти и улучшать свои навыки»</blockquote>
+          <div class="p-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+          <a class="p-src" href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">Отзыв в 2ГИС <svg class="ico"><use href="#i-aur"/></svg></a></div>
+        <figcaption><b>Мария И.</b><span>28 августа 2026</span></figcaption>
+      </figure>
+      <figure class="sheet">
+        <div class="paper"><div class="p-top"><span>Муза / 03</span><span>5 из 5</span></div>
+          <blockquote>«Занятия включают не только танцы, но и физ подготовку, растяжку»</blockquote>
+          <div class="p-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+          <a class="p-src" href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">Отзыв в 2ГИС <svg class="ico"><use href="#i-aur"/></svg></a></div>
+        <figcaption><b>Гузель Х.</b><span>29 августа 2026</span></figcaption>
+      </figure>
+      <figure class="sheet">
+        <div class="paper"><div class="p-top"><span>Муза / 04</span><span>5 из 5</span></div>
+          <blockquote>«Элина подробно объясняет движения, уделяя внимание деталям и ощущениям»</blockquote>
+          <div class="p-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+          <a class="p-src" href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">Отзыв в 2ГИС <svg class="ico"><use href="#i-aur"/></svg></a></div>
+        <figcaption><b>Софья К.</b><span>27 августа 2026</span></figcaption>
+      </figure>
+      <figure class="sheet">
+        <div class="paper"><div class="p-top"><span>Муза / 05</span><span>5 из 5</span></div>
+          <blockquote>«В коридоре есть зеркало, где перед занятием можно потренироваться… опытные тренера, которые обучат вас танцевать с нуля»</blockquote>
+          <div class="p-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+          <a class="p-src" href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">Отзыв в 2ГИС <svg class="ico"><use href="#i-aur"/></svg></a></div>
+        <figcaption><b>Эвелина В.</b><span>27 августа 2026</span></figcaption>
+      </figure>
+      <figure class="sheet">
+        <div class="paper"><div class="p-top"><span>Муза / 06</span><span>5 из 5</span></div>
+          <blockquote>«Анжелика ведет 2 открытые группы разного возраста и 2 закрытые команды»</blockquote>
+          <div class="p-lines" aria-hidden="true"><i></i><i></i><i></i></div>
+          <a class="p-src" href="https://2gis.ru/ufa/firm/70000001117274453/tab/reviews" target="_blank" rel="noopener">Отзыв в 2ГИС <svg class="ico"><use href="#i-aur"/></svg></a></div>
+        <figcaption><b>Ирина Г.</b><span>31 августа 2026</span></figcaption>
+      </figure>
+    </div>
+    <div class="lane-ctrl">
+      <span class="lane-hint">Листайте ленту вбок</span>
+      <div class="ctrl-row">
+        <button class="cbtn" id="lPrev" type="button" aria-label="Предыдущий отзыв"><svg class="ico"><use href="#i-al"/></svg></button>
+        <span class="count" id="lCount">01 / 06</span>
+        <button class="cbtn" id="lNext" type="button" aria-label="Следующий отзыв"><svg class="ico"><use href="#i-ar"/></svg></button>
+      </div>
     </div>
   </section>
 
   <!-- 05 ПЕДАГОГИ -->
-  <section class="sec" id="teachers" aria-labelledby="tTitle">
+  <section class="sec teachers" id="teachers" aria-labelledby="tTitle">
     <div class="sec-top"><span class="mark">Педагоги</span><span>05 / Муза</span></div>
     <div class="head-split">
       <h2 class="h2" id="tTitle">Хореографы,<span class="g">о которых пишут</span></h2>
-      <p class="side">Имена — из видео студии и отзывов в 2ГИС.<br>Расписание групп — уточняйте по телефону +7 986 967-48-88.</p>
+      <p class="side">Имена — из видео студии и отзывов в 2ГИС.<br>Расписание групп — уточняйте по телефону <span class="nw">+7 986 967-48-88</span>.</p>
     </div>
     <div class="t-grid">
       <article class="t">
-        <div class="t-plate" aria-hidden="true"><span class="k">Муза / 01</span><svg class="ico mk"><use href="#i-music"/></svg><span class="ini">Э</span><span class="np">Без фото</span></div>
+        <div class="t-plate" aria-hidden="true"><img class="duo" src="img/choreo-elina-2.jpg" alt="" loading="lazy" width="656" height="222"><span class="k">Муза / 01</span><span class="ini">ЭА</span><span class="pl">+</span><span class="np">Кадр из видео choreo — не фото педагога</span></div>
+        <div class="t-meta"><span>Хореография · choreo</span></div>
         <h3>Элина<br>Адыева</h3>
-        <p class="sp">Хореография · choreo</p>
         <p class="nt">Музыкальность, качество движения, амплитуда, текстуры и разные техники.</p>
-        <a class="row-link" href="#signup">Записаться <svg class="ico"><use href="#i-adr"/></svg></a>
+        <a class="row-link" href="#signup">Записаться <svg class="ico"><use href="#i-aur"/></svg></a>
       </article>
       <article class="t">
-        <div class="t-plate" aria-hidden="true"><span class="k">Муза / 02</span><svg class="ico mk"><use href="#i-music"/></svg><span class="ini">К</span><span class="np">Без фото</span></div>
+        <div class="t-plate" aria-hidden="true"><img class="duo" src="img/choreo-karolina.jpg" alt="" loading="lazy" width="656" height="340"><span class="k">Муза / 02</span><span class="ini">КТ</span><span class="pl">+</span><span class="np">Кадр из видео choreo — не фото педагога</span></div>
+        <div class="t-meta"><span>Хореография · choreo</span></div>
         <h3>Каролина<br>Тенякова</h3>
-        <p class="sp">Хореография · choreo</p>
         <p class="nt">Хореографии в экспериментальном направлении. Сама выступает на конкурсах.</p>
-        <a class="row-link" href="#signup">Записаться <svg class="ico"><use href="#i-adr"/></svg></a>
+        <a class="row-link" href="#signup">Записаться <svg class="ico"><use href="#i-aur"/></svg></a>
       </article>
       <article class="t">
-        <div class="t-plate" aria-hidden="true"><span class="k">Муза / 03</span><svg class="ico mk"><use href="#i-music"/></svg><span class="ini">А</span><span class="np">Без фото</span></div>
-        <h3>Анжелика</h3>
-        <p class="sp">Дети и подростки</p>
+        <div class="t-plate" aria-hidden="true"><img class="duo is-obj" src="img/fx/ribbon.svg" alt="" loading="lazy"><span class="k">Муза / 03</span><span class="ini">А</span><span class="pl">+</span><span class="np">Без фото</span></div>
+        <div class="t-meta"><span>Дети и подростки</span></div>
+        <h3>Анжелика<br>&nbsp;</h3>
         <p class="nt">Открытые группы разного возраста и закрытые команды, в том числе творческий состав Nova.</p>
-        <a class="row-link" href="#signup">Записаться <svg class="ico"><use href="#i-adr"/></svg></a>
+        <a class="row-link" href="#signup">Записаться <svg class="ico"><use href="#i-aur"/></svg></a>
       </article>
     </div>
     <p class="t-note">Фотографий педагогов на сайте нет намеренно.</p>
@@ -216,7 +250,7 @@
   <section class="sec loc" id="location" aria-labelledby="locTitle">
     <div class="sec-top"><span class="mark">Где нас найти</span><span>06 / Муза</span></div>
     <div class="loc-grid">
-      <div>
+      <div class="loc-left">
         <h2 class="h2" id="locTitle">Третий этаж,<span class="g">помещение 401</span></h2>
         <p class="addr">Уфа,<br>Коммунистическая ул., 45/3</p>
         <p class="addr-sub">БЦ «Деловой двор». Остановка «Столетия Башавтотранс» — около 500 м.</p>
@@ -224,35 +258,36 @@
           <div><span>Понедельник — пятница</span><b>17:00 — 22:00</b></div>
           <div><span>Суббота, воскресенье</span><b>уточняйте по телефону</b></div>
         </div>
-        <div class="loc-btns">
-          <a class="btn solid" href="tel:+79869674888"><svg class="ico"><use href="#i-phone"/></svg>Позвонить</a>
-          <a class="btn" href="https://t.me/+79869674888" target="_blank" rel="noopener"><svg class="ico"><use href="#i-send"/></svg>Telegram</a>
-          <a class="btn" href="https://2gis.ru/ufa/firm/70000001117274453" target="_blank" rel="noopener"><svg class="ico"><use href="#i-nav"/></svg>Маршрут в 2ГИС</a>
+        <div class="loc-links">
+          <a class="ulink" href="tel:+79869674888">Позвонить <svg class="ico"><use href="#i-aur"/></svg></a>
+          <a class="ulink" href="https://t.me/+79869674888" target="_blank" rel="noopener">Telegram <svg class="ico"><use href="#i-aur"/></svg></a>
+          <a class="ulink" href="https://2gis.ru/ufa/firm/70000001117274453" target="_blank" rel="noopener">Маршрут в 2ГИС <svg class="ico"><use href="#i-aur"/></svg></a>
         </div>
-        <p class="loc-note">Часы — по данным 2ГИС, перед визитом лучше уточнить по телефону +7 986 967-48-88. Оплата — наличными (2ГИС). Схема условная и не предназначена для навигации.</p>
+        <p class="loc-note">Часы — по данным 2ГИС, перед визитом лучше уточнить по телефону <span class="nw">+7 986 967-48-88</span>. Оплата — наличными (2ГИС). Схема условная и не предназначена для навигации.</p>
       </div>
       <div class="map">
         <svg viewBox="0 0 700 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Условная схема: студия на Коммунистической улице">
-          <rect width="700" height="520" fill="#e6e0d9"/>
-          <g fill="#d6cec5">
+          <rect width="700" height="520" fill="#e7e2dc"/>
+          <g fill="#d9d2ca">
             <path d="M70 20 L250 10 L290 120 L90 150 Z"/><path d="M420 20 L640 0 L690 110 L460 150 Z"/>
             <path d="M60 220 L200 200 L240 300 L80 330 Z"/><path d="M470 250 L640 230 L680 340 L500 370 Z"/>
-            <path d="M330 380 L470 360 L500 470 L350 500 Z"/>
+            <path d="M120 410 L260 390 L290 500 L140 520 Z"/><path d="M460 400 L600 380 L640 490 L490 515 Z"/>
           </g>
-                    <g stroke="#f3efea" stroke-linecap="square" fill="none">
-            <path d="M-20 190 L720 70" stroke-width="34"/>
-            <path d="M300 -20 L430 540" stroke-width="38"/>
+          <g stroke="#f3efea" stroke-linecap="square" fill="none">
+            <path d="M-20 190 L720 70" stroke-width="30"/>
+            <path d="M300 -20 L430 540" stroke-width="40"/>
             <path d="M-20 360 L720 220" stroke-width="22"/>
-            <path d="M560 -20 L620 540" stroke-width="18"/>
+            <path d="M560 -20 L620 540" stroke-width="16"/>
           </g>
-          <g stroke="#c9c0b6" stroke-width="1" fill="none"><path d="M-20 190 L720 70"/><path d="M300 -20 L430 540"/><path d="M-20 360 L720 220"/></g>
-          <text x="392" y="336" font-size="14" fill="#7a7068" transform="rotate(77 392 336)" font-family="Manrope, Arial">Коммунистическая ул.</text>
-                                        <circle cx="385" cy="218" r="52" fill="none" stroke="#e8442e" stroke-opacity=".35"/>
-          <circle cx="385" cy="218" r="20" fill="#e8442e"/>
-          <circle cx="385" cy="218" r="6" fill="#f3efea"/>
-          <rect x="314" y="284" width="148" height="34" fill="#f3efea"/>
-          <text x="388" y="306" text-anchor="middle" font-size="13" fill="#0d0a0a" font-family="Manrope, Arial">Муза · 3 этаж</text>
-                    <text x="680" y="500" text-anchor="end" font-size="12" fill="#5c534c" font-family="Manrope, Arial">Схема-заглушка</text>
+          <g stroke="#cbc3ba" stroke-width="1" fill="none"><path d="M-20 190 L720 70"/><path d="M300 -20 L430 540"/><path d="M-20 360 L720 220"/></g>
+          <text x="398" y="330" font-size="14" fill="#7a7068" transform="rotate(77 398 330)" font-family="Manrope, Arial">Коммунистическая ул.</text>
+          <circle cx="372" cy="216" r="50" fill="none" stroke="#e8442e" stroke-opacity=".35"/>
+          <circle cx="372" cy="216" r="40" fill="none" stroke="#e8442e" stroke-opacity=".2"/>
+          <circle cx="372" cy="216" r="30" fill="#e8442e"/>
+          <circle cx="372" cy="216" r="8" fill="#f3efea"/>
+          <rect x="300" y="276" width="144" height="36" fill="#f3efea"/>
+          <text x="372" y="299" text-anchor="middle" font-size="13" fill="#0d0a0a" font-family="Manrope, Arial">Муза · 3 этаж</text>
+          <text x="676" y="500" text-anchor="end" font-size="12" fill="#5c534c" font-family="Manrope, Arial">Схема-заглушка</text>
         </svg>
       </div>
     </div>
@@ -277,11 +312,12 @@
           <div class="field f-full"><label for="fDir">Направление <span class="opt-l">Необязательно</span></label><select id="fDir" name="dir"><option value="">Пока не знаю, нужна консультация</option></select></div>
           <div class="field f-full"><label for="fCom">Комментарий <span class="opt-l">Необязательно</span></label><textarea id="fCom" name="comment" maxlength="500" placeholder="Возраст ребёнка, опыт, удобные дни"></textarea></div>
         </div>
-        <div class="send">
-          <button class="sbtn primary" type="submit" data-act="tg"><span>Скопировать и открыть Telegram</span><svg class="ico"><use href="#i-send"/></svg></button>
-          <button class="sbtn" type="submit" data-act="wa"><span>WhatsApp</span><svg class="ico"><use href="#i-msg"/></svg></button>
-          <button class="sbtn" type="submit" data-act="copy"><span>Только скопировать</span><svg class="ico"><use href="#i-copy"/></svg></button>
-          <a class="sbtn" href="tel:+79869674888" style="grid-column:1/-1"><span>Позвонить: +7 986 967-48-88</span><svg class="ico"><use href="#i-phone"/></svg></a>
+        <button class="sbtn primary" type="submit" data-act="tg"><span>Скопировать и открыть Telegram</span><svg class="ico"><use href="#i-aur"/></svg></button>
+        <div class="alt-acts">
+          <span>Или:</span>
+          <button class="tlink" type="submit" data-act="wa">WhatsApp</button>
+          <button class="tlink" type="submit" data-act="copy">Только скопировать</button>
+          <a class="tlink" href="tel:+79869674888">Позвонить: +7 986 967-48-88</a>
         </div>
         <p class="status" id="suStatus" role="status" aria-live="polite"></p>
         <pre class="preview" id="suPreview" hidden></pre>
@@ -301,7 +337,7 @@
       </div>
       <div class="faq-list" id="faqList">
         <div class="q"><button type="button" aria-expanded="true" aria-controls="a1" id="q1"><span class="n">01</span><span class="qt">Сколько стоят занятия?</span><svg class="ico pm"><use href="#i-minus"/></svg></button>
-          <div class="ans" id="a1" role="region" aria-labelledby="q1">По данным 2ГИС: разовое занятие — 700–1 500 ₽, 4 занятия — 2 400–4 000 ₽, 8 занятий — 4 100–7 000 ₽. Цены даны диапазоном; сколько стоит конкретное направление, уточняйте по телефону.</div></div>
+          <div class="ans" id="a1" role="region" aria-labelledby="q1">По данным 2ГИС: разовое занятие — 700–1 500 ₽, 4 занятия — 2 400–4 000 ₽, 8 занятий — 4 100–7 000 ₽. Цены даны диапазоном; сколько стоит конкретное направление, уточняйте по телефону.</div></div>
         <div class="q"><button type="button" aria-expanded="false" aria-controls="a2" id="q2"><span class="n">02</span><span class="qt">Есть ли пробное занятие?</span><svg class="ico pm"><use href="#i-plus"/></svg></button>
           <div class="ans" id="a2" role="region" aria-labelledby="q2" hidden>Да, в прайсе 2ГИС есть «Первое пробное занятие» — 400–900 ₽.</div></div>
         <div class="q"><button type="button" aria-expanded="false" aria-controls="a3" id="q3"><span class="n">03</span><span class="qt">Можно прийти без опыта?</span><svg class="ico pm"><use href="#i-plus"/></svg></button>
@@ -327,10 +363,10 @@
   </div>
   <div class="f-bot">
     <p>Муза / Пространство танцевального искусства</p>
-    <p>Демо-концепт, не официальный сайт, удалим по первой просьбе. Данные, цены, отзывы и фото — из <a href="https://2gis.ru/ufa/firm/70000001117274453" target="_blank" rel="noopener">карточки студии в 2ГИС</a>. Предметы на первом экране и схема нарисованы для демо. Шрифт Manrope (OFL).</p>
+    <p>Демо-концепт, не официальный сайт, удалим по первой просьбе. Данные, цены, отзывы и фото — из <a href="https://2gis.ru/ufa/firm/70000001117274453" target="_blank" rel="noopener">карточки студии в 2ГИС</a>. Схема нарисована для демо. Предметы на первом экране — фото Pixabay / Wikimedia Commons. Фото: «<a href="https://commons.wikimedia.org/wiki/File:Pointe_shoes.jpg" target="_blank" rel="noopener">Pointe shoes</a>» — Keitei, <a href="https://creativecommons.org/licenses/by/2.5" target="_blank" rel="noopener">CC BY 2.5</a>; «<a href="https://commons.wikimedia.org/wiki/File:Metronome_(pendulum_swinging).jpg" target="_blank" rel="noopener">Metronome (pendulum swinging)</a>» — AndonicO, <a href="https://creativecommons.org/licenses/by/2.5" target="_blank" rel="noopener">CC BY 2.5</a> (Wikimedia Commons), изменено: убран фон и логотип. Остальные предметы первого экрана — Pixabay. Фото зала и кадры из видео — из карточки студии в 2ГИС. Шрифт Manrope (OFL).</p>
   </div>
 </footer>
 
-<script src="js/main.js"></script>
+<script src="js/main.js?v=4"></script>
 </body>
 </html>
