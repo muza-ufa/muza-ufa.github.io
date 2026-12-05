@@ -66,7 +66,7 @@ h1, h2, h3, p { margin: 0; }
 
 .obj { position: absolute; transform: translate(-50%, -50%); pointer-events: none; z-index: 2; }
 .obj.near { z-index: 4; }
-.obj { filter: drop-shadow(8px 20px 14px rgba(0,0,0,.32)); }
+.obj { filter: none; }
 .obj .mover { will-change: transform, opacity; }
 .obj img { width: 100%; height: auto; }
 .float-a { animation: float-a 7s ease-in-out infinite; }

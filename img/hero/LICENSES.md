@@ -25,3 +25,13 @@ Pixabay Content License: https://pixabay.com/service/license-summary/ — атр
 - headphones.png — из headphones.png (hayabuzo, Pixabay), уменьшено до 900 px.
 - spotlight.png — из **spotlight-2.png** (fsHH, Pixabay, https://pixabay.com/photos/headlights-light-lighting-1041094/): чёрный PAR из spotlight.png терялся на тёмном верхе градиента.
 - sneaker.png — из sneaker.png (Alexas_Fotos, Pixabay, https://pixabay.com/photos/shoe-platform-shoe-sole-high-2769335/), **обесцвечено в графит**: синий спорил с красным градиентом, перекрашенные варианты 2769336/42/47 (зелёный/розовый/красный) смотрелись хуже. Уменьшено до 900 px.
+
+## WebP v2 в sites/muza/img/hero/ (2026-12-05): цветокоррекция
+
+pointe.webp, metronome.webp, headphones.webp, spotlight.webp (исходник spotlight-2, fsHH) и sneaker.webp (Alexas_Fotos) сделаны заново из полноцветных вырезок rembg, без палитрового сжатия. Источники, авторы и лицензии те же, что выше. Что сделано:
+- повторены прежние правки: убрано пятно тени под лентой пуант, у метронома убраны логотип и надпись бренда, шкала восстановлена;
+- **цветокоррекция**: уровни по гистограмме предмета, лёгкая S-кривая, насыщенность +12–18% (пуанты, метроном), умеренная нерезкая маска (unsharp mask); у наушников и прожектора подняты тени и блики, добавлен светлый контур, чтобы они читались на тёмном фоне; кроссовок обесцвечен и тонирован в тёмный графит;
+- внизу вшита мягкая тень;
+- длинная сторона 1290–1550 px; увеличение не больше 1.3×; WebP с альфой, quality 90–92, method 6.
+
+В подписи для CC BY: «изменено: убран фон и логотип, цветокоррекция».
